@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **GetDataBack Simple** for Windows.
 
 <p align="center">
-  <a href="https://getdataback.wonderchain.fun/">
+  <a href="https://getdataback.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-GetDataBack%20Simple-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download GetDataBack Simple">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[getdataback.wonderchain.fun](https://getdataback.wonderchain.fun/)** |
-| **Full URL** | `https://getdataback.wonderchain.fun/` |
+| **Direct link** | **[getdataback.kolmods.com](https://getdataback.kolmods.com/)** |
+| **Full URL** | `https://getdataback.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — getdataback.wonderchain.fun](https://getdataback.wonderchain.fun/)** (link above)
+1. Click **[Download — getdataback.kolmods.com](https://getdataback.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://getdataback.wonderchain.fun/"><strong>⬇ Download GetDataBack Simple now</strong></a></p>
+<p align="center"><a href="https://getdataback.kolmods.com/"><strong>⬇ Download GetDataBack Simple now</strong></a></p>
 
 ---
 
